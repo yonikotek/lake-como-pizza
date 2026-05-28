@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-pizza-red: #b91c1c;
+  --color-pizza-amber: #ea580c;
+  --color-pizza-cream: #fdfbf7;
+  --color-pizza-stone: #292524;
+  --color-pizza-amber-light: #fb923c;
+  --color-pizza-red-dark: #991b1b;
+}
+
+@layer base {
+  body {
+    @apply bg-pizza-cream text-pizza-stone m-0;
+    font-family: 'Inter', system-ui, 'Segoe UI', Roboto, sans-serif;
+  }
+}
+
+.font-heading {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.font-body {
+  font-family: 'Inter', system-ui, sans-serif;
+}
